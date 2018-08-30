@@ -8,18 +8,10 @@ AngularJS is a JavaScript framework & is a library written in JavaScript. It can
 
 In my application I made use of the _ng-app_ directive (which defines an AngularJS application), the _ng-model_ which binds the value of HTML controls to application data as well as the _ng-bind_ directive which binds application data to the HTML view.
 
-_**index.html**_
-`<!---Bringing in Angular-->
-<script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.6.9/angular.min.js">
- <!--Using angular to get player/user name-->
-            <div ng-app="">
-                <p>Player Name : <input type="text" ng-model  ="name" placeholder="Enter name here"></p>
-                <!--Displays entered data & gets player ready-->
-                 {{name}} - Ready. Set. GO!
-            </div>`
-
 ### 3. Node.js HTTP Module
- https://www.w3schools.com/nodejs/nodejs_http.asp 
+The link I used for help: https://www.w3schools.com/nodejs/nodejs_http.asp 
+
+Node.js has a built-in module called HTTP, which allows Node.js to transfer data over the Hyper Text Transfer Protocol (HTTP).
 
 
 
