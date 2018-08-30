@@ -15,7 +15,7 @@ _**index.html**_
             <div ng-app="">
                 <p>Player Name : <input type="text" ng-model  ="name" placeholder="Enter name here"></p>
                 <!--Displays entered data & gets player ready-->
-                <h3> {{name}} - Ready. Set. GO!</h3>
+                 {{name}} - Ready. Set. GO!
             </div>`
 
 ### 3. Node.js HTTP Module
