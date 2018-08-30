@@ -10,9 +10,8 @@ In my application I made use of the _ng-app_ directive (which defines an Angular
 
 _**index.html**_
 `<!---Bringing in Angular-->
-<script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.6.9/angular.min.js">`
-
-` <!--Using angular to get player/user name-->
+<script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.6.9/angular.min.js">
+ <!--Using angular to get player/user name-->
             <div ng-app="">
                 <p>Player Name : <input type="text" ng-model  ="name" placeholder="Enter name here"></p>
                 <!--Displays entered data & gets player ready-->
