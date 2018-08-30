@@ -1,5 +1,8 @@
 ## The tools in which I have explored include:
 ### 1. Conveyer 
+This plugin I downloaded & enabled allows for quick & easy testing on a variety of different devices and browsers.
+I registered for an account to allow access over the internet.
+![](C:\Users\jessi\Desktop\Derivco Movie app)
 
 
 
